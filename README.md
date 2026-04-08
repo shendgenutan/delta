@@ -1,2 +1,2 @@
 # delta
-This id demo for git and github class
+This id demo for git and github class.
